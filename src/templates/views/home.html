@@ -1,0 +1,27 @@
+{{define "home"}}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="/static/images/cartridgeIcon.png" width="64" height="64">
+        </nav>
+    </header>
+    <h1>Cartridge</h1>
+    <p>{{.Count}}</p>
+    {{range .Results}}
+    <div>
+        <p>ui</p>
+        <h2>{{.Name}}</h2>
+        <img src="{{.BackgroundImage}}" width="64" height="64">
+        <p>{{.Released}}</p>
+    </div>
+    {{end}}
+</body>
+</html>
+{{end}}
